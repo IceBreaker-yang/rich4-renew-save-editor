@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# Save files and local test files
+slot-*.json
+test_*.json
+*.sav
+*.bak
+*.gz
+save/
+save_backups/
+
+# IDE and OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
